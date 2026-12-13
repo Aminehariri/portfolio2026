@@ -218,7 +218,7 @@ export default function Header  () {
           {/* Resume Button */}
           <div className="pt-3 flex md:justify-end">
             <a
-              href="/Cv-amine-hariri.pdf"
+              href="/CV-Amine-Hariri.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-3 rounded-full bg-[#F1EBE0] py-1.5 pl-5 pr-1.5 text-xs sm:text-sm font-semibold text-[#151311] shadow-lg shadow-black/20 transition-colors duration-300 hover:bg-white cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"

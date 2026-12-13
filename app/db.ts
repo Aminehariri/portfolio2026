@@ -6,7 +6,7 @@ const profile = {
   phone: "0657436353",
   phoneIntl: "+212657436353",
   linkedin: "https://www.linkedin.com/in/amine-hariri-966485235/",
-  cv: "/Cv-amine-hariri.pdf",
+  cv: "CV-Amine-Hariri.pdf",
 };
 
 const projects = [
